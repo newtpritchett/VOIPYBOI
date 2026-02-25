@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# React Native
+app/ios/Pods/
+app/ios/build/
+app/android/build/
+app/android/app/build/
+app/android/.gradle/
+*.hprof
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Metro
+*.jsbundle
+
+# TypeScript
+*.tsbuildinfo
